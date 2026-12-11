@@ -1,29 +1,10 @@
-# Sample: Plaid Web integration
+# This sample has moved
 
-## Running the sample
+The Plaid sample is now in [`gr4vy/samples-docs`](https://github.com/gr4vy/samples-docs), in the [`apps/plaid`](https://github.com/gr4vy/samples-docs/tree/main/apps/plaid) folder. It runs on its own from that folder. Its README there has the setup steps:
 
-To run this sample please perform the following steps.
+```bash
+git clone https://github.com/gr4vy/samples-docs.git
+cd samples-docs/apps/plaid
+```
 
-### Preparation
-
-- Create an API key in your Gr4vy dashboard and save it as `./private_key.pem`
-- Create a configuration using `cp config.json.example` and fill in the following values
-  - `id` - Your Gr4vy server ID, e.g. `example`.
-  - `server` - The environment to use for processing, either `production` or `sandbox`
-  - `paymentServiceId` - The ID of the payment service to use for processing the payment
-- Install Node `v20.9` or above as well as the dependencies for this project
-  - Enable [pnpm](https://pnpm.io) with `corepack enable` (the version is pinned in `package.json`)
-  - Run `pnpm install`
-- Start the server with `pnpm dev`
-
-### Running on HTTPS
-
-Next, it's possible to run the sample on HTTPs. We recommend using a free tool like [Ngrok](https://ngrok.com).
-
-- Expose your site over HTTPs with `ngrok`
-  - Run `ngrok http 3000`
-  - This exposes your site on an Ngrok domain, for example `https://40be-88-97-18-163.ngrok.io`
-
-## Checkout
-
-Once loaded, you should see the Plaid UI. Next, checkout using the phone number and OTP code displayed at the bottom of the screen.
+This repository is no longer maintained. See the [Gr4vy docs](https://docs.gr4vy.com/connections/payments/plaid-bank-integration) for the guide that uses the sample.
